@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tabla Periódica Interactiva — Autor: Alejandro Montejo de Luna | Copyright (c) 2026 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist periodic cell frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,28h40c3.3,0 6,2.7 6,6v40c0,3.3 -2.7,6 -6,6H34c-3.3,0 -6,-2.7 -6,-6V34c0,-3.3 2.7,-6 6,-6z" />
+    <!-- Inner tile -->
+    <path
+        android:fillColor="#0F4C81"
+        android:pathData="M36,34h36c1.1,0 2,0.9 2,2v36c0,1.1 -0.9,2 -2,2H36c-1.1,0 -2,-0.9 -2,-2V36c0,-1.1 0.9,-2 2,-2z" />
+    <!-- Atomic orbit ring -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,43a15,8 0,1 0,0.01 0z"
+        android:strokeColor="#64D2FF"
+        android:strokeWidth="2.4" />
+    <!-- Electron nucleus -->
+    <path
+        android:fillColor="#FFD166"
+        android:pathData="M54,49.5a4.5,4.5 0,1 0,0.01 0z" />
+    <!-- Small orbital electron -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67.5,49a2.5,2.5 0,1 0,0.01 0z" />
+    <!-- Stylized bars evoking atomic number & mass -->
+    <path
+        android:fillColor="#B8E1FF"
+        android:pathData="M39,38h9v2.8h-9z" />
+    <path
+        android:fillColor="#E2F1FF"
+        android:pathData="M39,66h30v2.8h-30z" />
+</vector>

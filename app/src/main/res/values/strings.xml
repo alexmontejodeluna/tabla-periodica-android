@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tabla Periódica Interactiva — Autor: Alejandro Montejo de Luna | Copyright (c) 2026 -->
+<resources>
+    <string name="app_name">Tabla Periódica</string>
+    <string name="app_author">Alejandro Montejo de Luna</string>
+    <string name="app_author_credit">Desarrollado por Alejandro Montejo de Luna</string>
+    <string name="app_copyright">© 2026 Alejandro Montejo de Luna</string>
+    <string name="app_description" formatted="false">Tabla periódica interactiva 100 % offline con datos reales de los 118 elementos IUPAC.</string>
+    <string name="open_wikipedia_error">No se encontró un navegador disponible para abrir Wikipedia.</string>
+</resources>

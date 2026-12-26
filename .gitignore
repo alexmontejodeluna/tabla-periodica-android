@@ -1,0 +1,30 @@
+# Tabla Periódica Interactiva — Autor: Alejandro Montejo de Luna
+# Copyright (c) 2026 Alejandro Montejo de Luna
+
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.idsig
+*.aab
+*.ap_
+*.dex
+
+# Local machine & IDE config
+local.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Signing secrets (never commit keystores)
+*.jks
+*.keystore
+keystore.properties
+
+# Logs & temporary files
+*.log
+*.hprof
